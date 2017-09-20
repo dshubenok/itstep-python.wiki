@@ -23,8 +23,8 @@
 22. Развёртывание приложения (2 пары)
 
 ## Полезные ссылки
-1.[Python Docs](https://docs.python.org)
-2.[PEP8](https://www.python.org/dev/peps/pep-0008/)
-3.
-4.
-5. 
+1. [Python Docs](https://docs.python.org)
+2. [PEP8](https://www.python.org/dev/peps/pep-0008/)
+3. Три 
+4. Четыре
+5. Пять
